@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>场景一 · 非标替代演示 · 智投通</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="6" fill="url(#logoGrad)"/>
+              <path d="M8 22V10h4.5l3.5 7 3.5-7H24v12h-3.5v-7.2L17.2 22h-2.4L11.5 14.8V22H8z" fill="white"/>
+              <defs>
+                <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+                  <stop stop-color="#1B4B8A"/>
+                  <stop offset="1" stop-color="#0D2F5E"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">智投通</span>
+            <span class="brand-tag">机构基金投研交易</span>
+          </div>
+        </a>
+
+        <nav class="nav">
+          <a href="home.html" class="nav-item">工作台</a>
+          <a href="scene1.html" class="nav-item active">智能配置</a>
+          <a href="#" class="nav-item">基金交易</a>
+          <a href="#" class="nav-item">资产台账</a>
+          <a href="#" class="nav-item">风控合规</a>
+        </nav>
+
+        <div class="user-area">
+          <div class="user-profile">
+            <div class="avatar">李</div>
+            <div class="user-info">
+              <span class="user-name">李婉清</span>
+              <span class="user-org">XX信托 · 标品转型业务部</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="scene-demo">
+      <!-- 左侧步骤条 -->
+      <aside class="step-sidebar">
+        <div class="step-sidebar-header">
+          <span class="step-sidebar-label">场景一</span>
+          <h2>非标替代白盒化零件拼装</h2>
+        </div>
+        <ol class="step-list" id="stepList">
+          <li class="step-item active" data-step="1">
+            <span class="step-dot">1</span>
+            <div class="step-text">
+              <strong>入口</strong>
+              <span>进入智能配置 · 非标替代模式</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="2">
+            <span class="step-dot">2</span>
+            <div class="step-text">
+              <strong>数据输入</strong>
+              <span>上传非标合同 PDF</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="3">
+            <span class="step-dot">3</span>
+            <div class="step-text">
+              <strong>提取预览</strong>
+              <span>关键要素识别确认</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="4">
+            <span class="step-dot">4</span>
+            <div class="step-text">
+              <strong>AI 翻译</strong>
+              <span>约束条件映射</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="5">
+            <span class="step-dot">5</span>
+            <div class="step-text">
+              <strong>方案生成</strong>
+              <span>白盒化零件拼装</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="6">
+            <span class="step-dot">6</span>
+            <div class="step-text">
+              <strong>白盒透视</strong>
+              <span>选基逻辑 · 对比 · 压测</span>
+            </div>
+          </li>
+          <li class="step-item" data-step="7">
+            <span class="step-dot">7</span>
+            <div class="step-text">
+              <strong>落地同步</strong>
+              <span>说明书生成 · 同步基构通</span>
+            </div>
+          </li>
+        </ol>
+        <a href="scene1-intro.html" class="step-back-link">← 返回场景介绍</a>
+      </aside>
+
+      <!-- 右侧主内容 -->
+      <section class="step-content">
+        <!-- Step 1: 入口 -->
+        <div class="step-panel active" id="step1">
+          <div class="step-panel-header">
+            <h3>智能配置</h3>
+            <p>选择配置模式，开始机构级组合方案构建</p>
+          </div>
+
+          <div class="context-banner">
+            <div class="context-icon">⚠</div>
+            <div>
+              <strong>背景案例</strong>
+              <p>某 5 亿元「XX 城投非标信托」将于下周到期，年化收益 7.5%、期限 2 年、按季付息。受新规影响无法续作，需转化为标品方案并向 CIO 汇报。</p>
+            </div>
+          </div>
+
+          <div class="mode-selector">
+            <div class="mode-card">
+              <span class="mode-icon">📊</span>
+              <span class="mode-name">目标收益配置</span>
+            </div>
+            <div class="mode-card active">
+              <span class="mode-badge">当前模式</span>
+              <span class="mode-icon">🔄</span>
+              <span class="mode-name">非标替代</span>
+              <span class="mode-desc">上传非标合同，AI 自动解析并生成标品替代方案</span>
+            </div>
+            <div class="mode-card">
+              <span class="mode-icon">🎯</span>
+              <span class="mode-name">约束优化</span>
+            </div>
+            <div class="mode-card">
+              <span class="mode-icon">📋</span>
+              <span class="mode-name">自定义拼装</span>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-primary" data-next="2">确认进入【非标替代】模式 →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: 数据输入 -->
+        <div class="step-panel" id="step2">
+          <div class="step-panel-header">
+            <h3>上传非标合同</h3>
+            <p>系统将使用 OCR + NLP 自动识别合同关键要素</p>
+          </div>
+
+          <div class="upload-zone" id="uploadZone">
+            <div class="upload-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="17 8 12 3 7 8"/>
+                <line x1="12" y1="3" x2="12" y2="15"/>
+              </svg>
+            </div>
+            <p class="upload-title">拖拽文件到此处，或点击上传</p>
+            <p class="upload-hint">支持 PDF 格式，单文件不超过 50MB</p>
+            <button class="btn btn-outline" id="uploadBtn">选择文件</button>
+            <input type="file" id="fileInput" accept=".pdf" hidden />
+          </div>
+
+          <div class="upload-progress hidden" id="uploadProgress">
+            <div class="file-preview">
+              <span class="file-icon">📄</span>
+              <div class="file-info">
+                <span class="file-name">XX城投信托计划.pdf</span>
+                <span class="file-size">2.4 MB</span>
+              </div>
+              <span class="file-status" id="uploadStatus">上传中...</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="1">← 上一步</button>
+            <button class="btn btn-primary hidden" id="step2Next" data-next="3">解析合同 →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: 提取预览 -->
+        <div class="step-panel" id="step3">
+          <div class="step-panel-header">
+            <h3>合同要素提取预览</h3>
+            <p>AI 已从《XX城投信托计划.pdf》中识别以下关键信息，请确认</p>
+          </div>
+
+          <div class="extract-grid">
+            <div class="extract-card">
+              <span class="extract-label">预期年化收益</span>
+              <span class="extract-value highlight">7.5%</span>
+            </div>
+            <div class="extract-card">
+              <span class="extract-label">产品期限</span>
+              <span class="extract-value">2 年</span>
+            </div>
+            <div class="extract-card">
+              <span class="extract-label">付息方式</span>
+              <span class="extract-value">按季付息</span>
+            </div>
+            <div class="extract-card">
+              <span class="extract-label">产品规模</span>
+              <span class="extract-value">5 亿元</span>
+            </div>
+            <div class="extract-card wide">
+              <span class="extract-label">风险特征</span>
+              <span class="extract-value">
+                <span class="tag tag-warn">刚兑预期</span>
+                <span class="tag tag-info">土地抵押</span>
+                <span class="tag tag-info">城投平台</span>
+              </span>
+            </div>
+            <div class="extract-card wide">
+              <span class="extract-label">底层资产</span>
+              <span class="extract-value text-sm">XX 市城市建设投资集团有限公司 · 基础设施建设项目信托贷款</span>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="2">← 重新上传</button>
+            <button class="btn btn-primary" data-next="4">生成替代方案 →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: AI 翻译 -->
+        <div class="step-panel" id="step4">
+          <div class="step-panel-header">
+            <h3>AI 约束条件翻译</h3>
+            <p>将非标产品特征映射为标品基金组合的配置约束</p>
+          </div>
+
+          <div class="mapping-flow">
+            <div class="mapping-col source">
+              <h4>非标特征</h4>
+              <div class="mapping-item">
+                <span class="mapping-key">7.5% 预期收益</span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">按季付息</span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">刚兑预期 + 土地抵押</span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">2 年期限</span>
+              </div>
+            </div>
+
+            <div class="mapping-arrows">
+              <div class="mapping-arrow">→</div>
+              <div class="mapping-arrow">→</div>
+              <div class="mapping-arrow">→</div>
+              <div class="mapping-arrow">→</div>
+            </div>
+
+            <div class="mapping-col target">
+              <h4>标品配置约束</h4>
+              <div class="mapping-item">
+                <span class="mapping-key">组合目标年化</span>
+                <span class="mapping-val">≥ 6.0%<small>（替代收益）</small></span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">现金流匹配</span>
+                <span class="mapping-val">高股息 + REITs 分红</span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">风险替代</span>
+                <span class="mapping-val">利率债 + 实物资产</span>
+              </div>
+              <div class="mapping-item">
+                <span class="mapping-key">久期约束</span>
+                <span class="mapping-val">1.5 – 2.5 年</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-thinking">
+            <span class="ai-dot"></span>
+            <span>AI 正在基于约束条件进行白盒化零件匹配...</span>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="3">← 上一步</button>
+            <button class="btn btn-primary" data-next="5">查看生成方案 →</button>
+          </div>
+        </div>
+
+        <!-- Step 5: 方案生成 -->
+        <div class="step-panel" id="step5">
+          <div class="step-panel-header">
+            <h3>替代方案 · 白盒化零件拼装</h3>
+            <p>基于「零件思维」，用不同基金类型拼装出接近原非标特征的组合</p>
+          </div>
+
+          <div class="plans-grid">
+            <div class="plan-card">
+              <span class="plan-label">方案 B</span>
+              <div class="plan-mix">
+                <div class="mix-row"><span>短债基金</span><span>45%</span></div>
+                <div class="mix-row"><span>固收+</span><span>35%</span></div>
+                <div class="mix-row"><span>高股息 ETF</span><span>20%</span></div>
+              </div>
+              <div class="plan-stats">
+                <div><span>预期年化</span><strong>5.8%</strong></div>
+                <div><span>最大回撤</span><strong>2.1%</strong></div>
+                <div><span>分红</span><strong>半年</strong></div>
+              </div>
+            </div>
+
+            <div class="plan-card recommended">
+              <span class="plan-label">方案 A · 推荐</span>
+              <div class="plan-mix">
+                <div class="mix-row"><span>利率债基金</span><span>60%</span></div>
+                <div class="mix-row"><span>量化中性</span><span>25%</span></div>
+                <div class="mix-row"><span>高股息/REITs</span><span>15%</span></div>
+              </div>
+              <div class="plan-stats">
+                <div><span>预期年化</span><strong class="positive">6.2%</strong></div>
+                <div><span>最大回撤</span><strong>2.8%</strong></div>
+                <div><span>分红</span><strong>按季</strong></div>
+              </div>
+              <button class="btn btn-outline btn-sm" id="whiteboxBtn">白盒透视 →</button>
+            </div>
+
+            <div class="plan-card">
+              <span class="plan-label">方案 C</span>
+              <div class="plan-mix">
+                <div class="mix-row"><span>信用债基金</span><span>50%</span></div>
+                <div class="mix-row"><span>CTA 策略</span><span>30%</span></div>
+                <div class="mix-row"><span>REITs</span><span>20%</span></div>
+              </div>
+              <div class="plan-stats">
+                <div><span>预期年化</span><strong>6.5%</strong></div>
+                <div><span>最大回撤</span><strong>3.5%</strong></div>
+                <div><span>分红</span><strong>按季</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="4">← 上一步</button>
+            <button class="btn btn-primary" data-next="6">查看方案 A 白盒透视 →</button>
+          </div>
+        </div>
+
+        <!-- Step 6: 白盒透视 -->
+        <div class="step-panel" id="step6">
+          <div class="step-panel-header">
+            <h3>白盒透视 · 方案 A</h3>
+            <p>每一只基金的入选逻辑透明可查，支持对比分析与压力测试</p>
+          </div>
+
+          <div class="whitebox-section">
+            <h4>选基逻辑</h4>
+            <div class="logic-list">
+              <div class="logic-item">
+                <span class="logic-fund">广发中债 1-3 年国开债 A</span>
+                <span class="logic-reason">1.9 年久期最接近原非标资产，利率债零信用风险，替代刚兑预期的安全垫</span>
+                <span class="logic-weight">60%</span>
+              </div>
+              <div class="logic-item">
+                <span class="logic-fund">汇添富绝对收益策略 A</span>
+                <span class="logic-reason">量化中性策略，与市场相关性低，提供额外 1.2% 年化增强</span>
+                <span class="logic-weight">25%</span>
+              </div>
+              <div class="logic-item">
+                <span class="logic-fund">华夏中证红利 ETF + 中金普洛斯 REIT</span>
+                <span class="logic-reason">高股息 + 实物资产分红，匹配按季付息现金流需求</span>
+                <span class="logic-weight">15%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="whitebox-section">
+            <h4>原非标 vs 替代方案对比</h4>
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>指标</th>
+                  <th>原非标信托</th>
+                  <th>方案 A（标品组合）</th>
+                  <th>差异</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>预期年化收益</td>
+                  <td>7.5%</td>
+                  <td>6.2%</td>
+                  <td class="negative">-1.3 pct</td>
+                </tr>
+                <tr>
+                  <td>产品期限</td>
+                  <td>2 年</td>
+                  <td>1.9 年（加权久期）</td>
+                  <td class="positive">基本一致</td>
+                </tr>
+                <tr>
+                  <td>最大回撤</td>
+                  <td>0%（隐性刚兑）</td>
+                  <td>2.8%</td>
+                  <td class="negative">+2.8 pct</td>
+                </tr>
+                <tr>
+                  <td>付息频率</td>
+                  <td>按季</td>
+                  <td>按季分红</td>
+                  <td class="positive">匹配</td>
+                </tr>
+                <tr>
+                  <td>流动性</td>
+                  <td>封闭 2 年</td>
+                  <td>T+1 开放申赎</td>
+                  <td class="positive">显著改善</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="whitebox-section">
+            <h4>压力测试 · 地产违约情景</h4>
+            <div class="stress-test">
+              <div class="stress-scenario">
+                <span class="stress-label">情景假设</span>
+                <p>某头部房企违约，信用利差走阔 80bp，地产 REITs 下跌 15%</p>
+              </div>
+              <div class="stress-result safe">
+                <span class="stress-label">方案 A 影响</span>
+                <p><strong>组合净值影响 -0.4%</strong> · 零地产敞口（利率债部分不受影响，REITs 占比仅 8%）</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="5">← 返回方案列表</button>
+            <button class="btn btn-primary" data-next="7">确认方案，进入落地 →</button>
+          </div>
+        </div>
+
+        <!-- Step 7: 落地同步 -->
+        <div class="step-panel" id="step7">
+          <div class="step-panel-header">
+            <h3>方案落地</h3>
+            <p>一键生成标品信托说明书，同步至基构通发起交易</p>
+          </div>
+
+          <div class="finalize-card">
+            <div class="finalize-summary">
+              <h4>方案 A · 确认信息</h4>
+              <div class="finalize-meta">
+                <span>替代规模：<strong>5 亿元</strong></span>
+                <span>预期年化：<strong>6.2%</strong></span>
+                <span>组合久期：<strong>1.9 年</strong></span>
+                <span>分红频率：<strong>按季</strong></span>
+              </div>
+            </div>
+
+            <div class="finalize-actions">
+              <button class="btn btn-primary btn-lg" id="genProspectusBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                一键生成标品信托说明书
+              </button>
+              <button class="btn btn-accent btn-lg" id="syncBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                同步基构通
+              </button>
+            </div>
+
+            <div class="finalize-result hidden" id="finalizeResult">
+              <div class="result-item success">
+                <span class="result-icon">✓</span>
+                <div>
+                  <strong>标品信托说明书已生成</strong>
+                  <p>《XX 城投非标替代标品信托计划说明书 v1.0》· 已发送至您的邮箱</p>
+                </div>
+              </div>
+              <div class="result-item success">
+                <span class="result-icon">✓</span>
+                <div>
+                  <strong>已同步至基构通</strong>
+                  <p>3 只成分基金已加入授信白名单，可发起批量申购</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button class="btn btn-ghost" data-prev="6">← 上一步</button>
+            <a href="index.html" class="btn btn-outline">返回首页</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>智投通 · 机构基金投研交易平台 Demo</span>
+      <span>数据仅供演示 · 非真实交易数据</span>
+    </footer>
+  </div>
+
+  <script src="scene1.js"></script>
+</body>
+</html>
